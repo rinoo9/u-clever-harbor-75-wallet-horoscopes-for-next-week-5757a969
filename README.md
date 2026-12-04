@@ -4,6 +4,6 @@
 
 # Wallet Horoscopes for Next Week
 
-A make.fun bounty entry: one line, 19 words, forecasting next week for a crypto wallet — the coin you forgot doubles, the one you watched all week sinks, and you'll call both "the plan".
+A make.fun bounty entry: one line, 16 words, forecasting next week for a crypto wallet — Mercury enters the wallet, you'll buy the top, sell the bottom, then blame Mercury.
 
 `main.py` (Python, standard library only, no network) writes the single-line horoscope deterministically to `/output/entry.txt`.

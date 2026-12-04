@@ -8,9 +8,8 @@ Standard library only; no network access, no environment reads.
 import os
 
 ENTRY = (
-    "Next week, the coin you forgot doubles. "
-    "The one you watched all week sinks. "
-    "You'll call both 'the plan'."
+    "Next week, Mercury enters your wallet: "
+    "you'll buy the top, sell the bottom, then blame Mercury."
 )
 
 MAX_WORDS = 20
@@ -32,9 +31,11 @@ def validate(entry: str) -> None:
 
 
 def main() -> None:
-    # One line, 19 words, 104 characters: a horoscope for a crypto wallet
-    # covering next week, written for a tired degen. The entry text is a
-    # fixed constant, so every run produces byte-identical output.
+    # One line, 16 words, 95 characters: a horoscope for a crypto wallet
+    # covering next week, written for a tired degen. Mercury enters the
+    # wallet, the degen buys the top, sells the bottom, then blames the
+    # planet. The entry text is a fixed constant, so every run produces
+    # byte-identical output.
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
